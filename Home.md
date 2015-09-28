@@ -4,9 +4,9 @@ This is a Simple and Realtime JavaScript chart that does not depend on libraries
 ## How to use
 jsfiddle.net: [http://jsfiddle.net/UkdvS/461/](http://jsfiddle.net/UkdvS/461/)
 
-`<script src="http://ccchart.org/js/ccchart.js" charset="utf-8"></script>
-<canvas id="hoge"></canvas>
-<script>
+<code><pre>&lt;script src="http://ccchart.org/js/ccchart.js" charset="utf-8">&lt;/script>
+&lt;canvas id="hoge">&lt;/canvas>
+&lt;script>
 var chartdata1 = {
 
   "config": {
@@ -31,4 +31,4 @@ var chartdata1 = {
   ]
 };
 ccchart.init('hoge', chartdata1)
-</script>`
+&lt;/script></code></pre>
