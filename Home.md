@@ -3,8 +3,8 @@ This is a Simple and Realtime JavaScript chart that does not depend on libraries
 
 ## How to use
 jsfiddle.net: [http://jsfiddle.net/UkdvS/461/](http://jsfiddle.net/UkdvS/461/)
-<pre>
-<script src="http://ccchart.org/js/ccchart.js" charset="utf-8"></script>
+
+`<script src="http://ccchart.org/js/ccchart.js" charset="utf-8"></script>
 <canvas id="hoge"></canvas>
 <script>
 var chartdata1 = {
@@ -31,4 +31,4 @@ var chartdata1 = {
   ]
 };
 ccchart.init('hoge', chartdata1)
-</script></pre>
+</script>`
