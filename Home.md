@@ -3,11 +3,9 @@ This is a Simple and Realtime JavaScript chart that does not depend on libraries
 
 ## How to use
 
-      <ol>
-      <li>Write the <code>&lt;script src="http://ccchart.com/js/ccchart.js" charset="utf-8"&gt;&lt;/script&gt;</code>, 
-      <li>Write the <code>&lt;canvas id="hoge"&gt;&lt;/canvas&gt;</code>, 
-      <li>And enjoy following sample codes & customize!
-      </ol>
+1. Write the <code>&lt;script src="http://ccchart.com/js/ccchart.js" charset="utf-8"&gt;&lt;/script&gt;</code>, 
+2. Write the <code>&lt;canvas id="hoge"&gt;&lt;/canvas&gt;</code>, 
+3. And enjoy following sample codes & customize!
 
 #### Default Sample
 jsfiddle.net: [http://jsfiddle.net/UkdvS/463/](http://jsfiddle.net/UkdvS/463/)
