@@ -2,6 +2,7 @@
 This is a Simple and Realtime JavaScript chart that does not depend on libraries such as jQuery or google APIs.
 
 ## How to use
+#### Default Sample
 jsfiddle.net: [http://jsfiddle.net/UkdvS/463/](http://jsfiddle.net/UkdvS/463/)
 <code><pre>&lt;script src="http://ccchart.org/js/ccchart.js" charset="utf-8">&lt;/script>
 &lt;canvas id="hoge">&lt;/canvas>
@@ -20,7 +21,7 @@ var chartdata0 = {
 ccchart.init('hoge', chartdata0);
 &lt;/script></code></pre>
 
-
+#### add same config properties
 jsfiddle.net: [http://jsfiddle.net/UkdvS/461/](http://jsfiddle.net/UkdvS/461/)
 <code><pre>&lt;script src="http://ccchart.org/js/ccchart.js" charset="utf-8">&lt;/script>
 &lt;canvas id="hoge">&lt;/canvas>
