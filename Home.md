@@ -8,7 +8,6 @@ jsfiddle.net: [http://jsfiddle.net/UkdvS/461/](http://jsfiddle.net/UkdvS/461/)
 &lt;canvas id="hoge">&lt;/canvas>
 &lt;script>
 var chartdata1 = {
-
   "config": {
     "title": "Line Chart",
     "subTitle": "simple line chart",
@@ -23,7 +22,6 @@ var chartdata1 = {
     "useMarker": "maru",
     "markerWidth": 12
   },
-
   "data": [
     ["Year",2007,2008,2009,2010,2011,2012,2013],
     ["tea",435,332,524,688,774,825,999],
