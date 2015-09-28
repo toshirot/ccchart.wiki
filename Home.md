@@ -3,8 +3,8 @@ This is a Simple and Realtime JavaScript chart that does not depend on libraries
 
 ## How to use
 
-1. Write the <code>&lt;script src="http://ccchart.com/js/ccchart.js" charset="utf-8"&gt;&lt;/script&gt;</code>, 
-2. Write the <code>&lt;canvas id="hoge"&gt;&lt;/canvas&gt;</code>, 
+1. Write the <code>&lt;script src="http://ccchart.com/js/ccchart.js" charset="utf-8"&gt;&lt;/script&gt;</code>
+2. Write the <code>&lt;canvas id="hoge"&gt;&lt;/canvas&gt;</code>
 3. And enjoy following sample codes & customize!
 
 #### Default Sample
