@@ -2,6 +2,13 @@
 This is a Simple and Realtime JavaScript chart that does not depend on libraries such as jQuery or google APIs.
 
 ## How to use
+
+      <ol>
+      <li>Write the &lt;script src="<a href="./js/ccchart.js" target="js">ccchart.js</a>" charset="utf-8"&gt;&lt;/script&gt;, 
+      <li>Write the &lt;canvas id="hoge"&gt;&lt;/canvas&gt;, 
+      <li>And enjoy following sample codes & customize!
+      </ol>
+
 #### Default Sample
 jsfiddle.net: [http://jsfiddle.net/UkdvS/463/](http://jsfiddle.net/UkdvS/463/)
 <code><pre>&lt;script src="http://ccchart.org/js/ccchart.js" charset="utf-8">&lt;/script>
