@@ -21,7 +21,7 @@ var chartdata0 = {
 ccchart.init('hoge', chartdata0);
 &lt;/script></code></pre>
 
-#### add same config properties
+#### Add some config properties
 jsfiddle.net: [http://jsfiddle.net/UkdvS/461/](http://jsfiddle.net/UkdvS/461/)
 <code><pre>&lt;script src="http://ccchart.org/js/ccchart.js" charset="utf-8">&lt;/script>
 &lt;canvas id="hoge">&lt;/canvas>
