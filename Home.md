@@ -51,14 +51,14 @@ ccchart.init('hoge', chartdata1)
 &lt;/script></code></pre>
 
 #### If the chart type to Bar
-jsfiddle.net: [http://jsfiddle.net/UkdvS/464/](http://jsfiddle.net/UkdvS/464/)
+jsfiddle.net: [http://jsfiddle.net/UkdvS/465/](http://jsfiddle.net/UkdvS/465/)
 <code><pre>&lt;script src="http://ccchart.org/js/ccchart.js" charset="utf-8">&lt;/script>
 &lt;canvas id="hoge">&lt;/canvas>
 &lt;script>
 var chartdata0 = {
   "config": {
-    "title": "Default Line Chart",
-    "subTitle": "Default line chart",
+    "title": "bar Chart",
+    "subTitle": "bar chart",
     "type": "bar"
   },
   "data": [
