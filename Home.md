@@ -5,7 +5,7 @@ This is a Simple and Realtime JavaScript chart that does not depend on libraries
 
 1. Load <code>&lt;script src="http://ccchart.com/js/ccchart.js" charset="utf-8"&gt;&lt;/script&gt;</code>
 2. Canvas <code>&lt;canvas id="hoge"&gt;&lt;/canvas&gt;</code>
-3. And enjoy following sample codes & customize!
+3. And enjoy following sample codes & customize! @see [http://ccchart.com](http://ccchart.com)
 
 #### Default Sample
 jsfiddle.net: [http://jsfiddle.net/UkdvS/463/](http://jsfiddle.net/UkdvS/463/)
