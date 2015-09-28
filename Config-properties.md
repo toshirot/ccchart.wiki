@@ -1,5 +1,3 @@
-# Config properties 
-
 ## Properties for all types
 ### Area setting
 ### Background setting
