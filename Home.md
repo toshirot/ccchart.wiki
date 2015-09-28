@@ -4,7 +4,7 @@ This is a Simple and Realtime JavaScript chart that does not depend on libraries
 ## How to use
 
       <ol>
-      <li>Write the <code>&lt;script src="<a href="http://ccchart.com/js/ccchart.js" target="js">ccchart.js</a>" charset="utf-8"&gt;&lt;/script&gt;</code>, 
+      <li>Write the <code>&lt;script src="http://ccchart.com/js/ccchart.js" charset="utf-8"&gt;&lt;/script&gt;</code>, 
       <li>Write the <code>&lt;canvas id="hoge"&gt;&lt;/canvas&gt;</code>, 
       <li>And enjoy following sample codes & customize!
       </ol>
