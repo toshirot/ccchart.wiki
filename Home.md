@@ -51,6 +51,7 @@ ccchart.init('hoge', chartdata1)
 &lt;/script></code></pre>
 
 #### If the chart type to Bar
+Change the config.type property to "bar".
 jsfiddle.net: [http://jsfiddle.net/UkdvS/465/](http://jsfiddle.net/UkdvS/465/)
 <code><pre>&lt;script src="http://ccchart.org/js/ccchart.js" charset="utf-8">&lt;/script>
 &lt;canvas id="hoge">&lt;/canvas>
