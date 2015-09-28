@@ -49,3 +49,23 @@ var chartdata1 = {
 };
 ccchart.init('hoge', chartdata1)
 &lt;/script></code></pre>
+
+#### If the chart type to Bar
+jsfiddle.net: [http://jsfiddle.net/UkdvS/464/](http://jsfiddle.net/UkdvS/464/)
+<code><pre>&lt;script src="http://ccchart.org/js/ccchart.js" charset="utf-8">&lt;/script>
+&lt;canvas id="hoge">&lt;/canvas>
+&lt;script>
+var chartdata0 = {
+  "config": {
+    "title": "Default Line Chart",
+    "subTitle": "Default line chart",
+    "type": "bar"
+  },
+  "data": [
+    ["Year",2007,2008,2009,2010,2011,2012,2013],
+    ["tea",435,332,524,688,774,825,999],
+    ["coffee",600,335,584,333,457,788,900],
+  ]
+};
+ccchart.init('hoge', chartdata0);
+&lt;/script></code></pre>
