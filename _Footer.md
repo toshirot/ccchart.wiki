@@ -1,1 +1,1 @@
-[ccchart.com](ccchart.com)
+[ccchart.com](ccchart.com) | [Chat](http://cht.pw/chat.htm)
