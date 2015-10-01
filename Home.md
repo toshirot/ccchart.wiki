@@ -4,9 +4,6 @@ Welcome to the ccchart wiki!
 
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
     <li>
-      <strong><a href="/toshirot/ccchart/wiki" class="wiki-page-link">Home</a></strong>
-    </li>
-    <li>
       <strong><a href="/toshirot/ccchart/wiki/1.-How-to-use" class="wiki-page-link">1. How to use</a></strong>
     </li>
     <li>
