@@ -1,1 +1,1 @@
-| [ccchart.com](ccchart.com) | [Chat](http://cht.pw/chat.htm) | 
+| [git/ccchart](https://github.com/toshirot/ccchart/) | [ccchart.com](ccchart.com) | [chat](http://cht.pw/chat.htm) | 
