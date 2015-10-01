@@ -2,7 +2,7 @@ Welcome to the ccchart wiki!
 
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
 
-
+<ul>
     <li>
       <strong><a href="/toshirot/ccchart/wiki/1.-How-to-use" class="wiki-page-link">1. How to use</a></strong>
     </li>
@@ -15,5 +15,5 @@ Welcome to the ccchart wiki!
     <li>
       <strong><a href="/toshirot/ccchart/wiki/4.-Config" class="wiki-page-link">4. Config</a></strong>
     </li>
-
+</ul>
 </div>
