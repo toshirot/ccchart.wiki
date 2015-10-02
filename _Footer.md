@@ -1,1 +1,1 @@
-| [git/ccchart](https://github.com/toshirot/ccchart/) | [http://ccchart.com](ccchart.com) | [chat](http://cht.pw/chat.htm) | [blog](http://ngw.jp/~tato/wp/?cat=6) |
+| [git/ccchart](https://github.com/toshirot/ccchart/) | [http://ccchart.com](http://ccchart.com) | [chat](http://cht.pw/chat.htm) | [blog](http://ngw.jp/~tato/wp/?cat=6) |
